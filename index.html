@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Aula JS</title>
+ <link rel="stylesheet" href="style.css" /> 
+</head>
+<body>
+
+  <h1>Cadastro de Postagem</h1>
+
+  <form id="post-form">
+
+    <label for="input-title">Título</label>
+    <input type="text" id="input-title" placeholder="Digite o título..." required />
+
+    <label for="input-conteudo">Conteúdo</label>
+    <textarea id="input-conteudo" placeholder="Digite o conteúdo..." required></textarea>
+
+    <button type="submit">Enviar POST</button>
+
+  </form>
+
+  <pre id="responsePostagem"></pre>
+
+  <hr />
+
+  <button id="btn-get">Buscar Posts (GET)</button>
+
+  <div id="network-info">
+    <h2>Detalhes da requisição</h2>
+    <pre id="network-details">Nenhuma requisição feita ainda.</pre>
+  </div>
+
+  <div id="pagination-controls" style="margin: 1rem 0; display: flex; gap: 0.5rem; align-items: center;">
+    <button id="btn-prev" disabled>Anterior</button>
+    <span id="page-indicator">Página 0</span>
+    <button id="btn-next" disabled>Próxima</button>
+  </div>
+
+  <ul id="post-list"></ul>
+
+ <script src="script.js"></script>
+
+</body>
+</html>
