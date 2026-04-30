@@ -1,0 +1,60 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 1rem;
+}
+
+h1 {
+  margin-bottom: 1rem;
+}
+
+form,
+#responsePostagem,
+#network-info,
+#pagination-controls,
+#post-list {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.3rem;
+}
+
+input[type="text"],
+textarea,
+button,
+pre {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+input[type="text"],
+textarea {
+  margin-bottom: 0.75rem;
+}
+
+button {
+  display: inline-block;
+  padding: 0.5rem 0.75rem;
+}
+
+#post-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+#post-list li {
+  margin-bottom: 0.5rem;
+}
+
+#pagination-controls {
+  display: block;
+}
+
+#pagination-controls button,
+#pagination-controls span {
+  display: inline-block;
+  margin-right: 0.5rem;
+}
